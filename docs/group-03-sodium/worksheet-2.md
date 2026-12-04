@@ -15,16 +15,13 @@ If you were going to create a program for this process, what things would the pr
 
 | No. | Object | Description |
 |:---:|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 | Subject_Teachers | Specific teacher in a specific subject |
+| 2 | Substitute_Teachers | The substitute for subject teachers when they're absent |
+| 3 | Advisers | The homeroom adviser of a class, manages attendance, chooses the class monitor |
+| 4 | Attendance_Sheet| Check the attendance of each student in a class |
+| 5 | Students | The students of a class |
+| 6 | Class_Monitor | Manages the class attendance|
+
 
 ### Object Evaluation
 
