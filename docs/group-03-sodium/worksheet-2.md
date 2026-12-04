@@ -45,14 +45,14 @@ Determine how your identified objects interact with one another.
 
 | No. | Object 1 | Interacts | Object 2 |
 |:---:|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
-| 6 | | | |
-| 7 | | | |
-| 8 | | | |
+| 1 |Advisers|Chooses|Class_Monitor|
+| 2 |Advisers|manages|Attendance_Sheet|
+| 3 |Class_Monitor|records attendance in|Attendance_Sheet|
+| 4 |Subject_Teacher|checks|Attendance_Sheet|
+| 5 |Substitute_Teacher|temporarily covers for|Subject_Teacher|
+| 6 |Substitute_Teacher|updates|Attendance_Sheet|
+| 7 |Students|has a record in|Attendance_Sheet|
+| 8 |Students|assigned to|Advisers|
 
 ---
 
