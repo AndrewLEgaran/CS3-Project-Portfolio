@@ -37,6 +37,6 @@ Your diagram should include:
 
 #### C. Overall Design Explanation
 Explain briefly how your classes work together in your proposed system.
-
+<img width="1920" height="1080" alt="Sodium_Group 3" src="https://github.com/user-attachments/assets/21ba952b-4e6f-40be-b51d-7ce6277a28aa" />
 UML Diagram Credits:
 Andrew Lester L. Egaran, John Nathaniel A. Andres
