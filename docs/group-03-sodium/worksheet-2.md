@@ -76,61 +76,84 @@ Analyze the attributes and methods of each identified class.
 
 ### Class No. 1
 
-**Class Name:** __________________________________
+**Class Name:** Students
 
 **Purpose:**  
-__________________________________________________
+The individuals being recorded. Their purpose is to be tracked, monitored and reported if ever. 
 
 #### Attributes
-
 | Attribute | Description |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+|Student Name|The full name of the student|
+|Grade & section|Grade level and Section assigned to student. Ex. 9-Sodium|
+|Student_id_number|The assigned number found on each student’s id.|
+|Student_status|The current status of the student ( Absent, Tardy, Incomplete Uniform, Cutting Class, etc.)|
+|Monitor|This is the role as|
 
 #### Methods
-
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+|get_info|This collects the input of the class monitor.|
+|set_status|This assigns the collected info and puts it to its proper group.|
+|display_info|Displays the student’s information.|
 
 ---
 
 ### Class No. 2
 
-**Class Name:** __________________________________
+**Class Name:** Teachers
 
 **Purpose:**  
-__________________________________________________
+The individuals that are able to record the information of attendance and make changes.
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+|teacher_name|The full name of the teacher.|
+|teacher_subject|The subject/period the teacher is teaching.|
 
 #### Methods
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+|get_info()|Gets the info of the teacher|
+|display_info()|Displays the info of the teacher|
 
 ---
 
 **Additional Classes:** Add another copy of the Class Analysis section for each additional class you identify.
 
 **Reminder:** Keep your project simple. Avoid creating unnecessary classes.
+
+### Class No. 3
+
+**Class Name:** Attendance_sheet
+
+**Purpose:**  
+The class that fills out the required information for the attendance and inherits the data needed.
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+|absentee|The students who are absent|
+|tardee_student|The students who are tardee/late to class.|
+|student_cutting|The students who cut classes.|
+|incomplete_uniform|The students without a complete uniform.|
+|excused|The students who are excused for their absence/tardiness/cutting/incomplete uniform|
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+|set_info()|Sets the info of whatever class.|
+|mark_absent()|Marks a specific student as absent.|
+|mark_tardy()|Marks a specific student as tardy.|
+|mark_cutting()|Marks a specific student as cutting classes.|
+|mark_incomp-uni()|Marks a specific student as having an incomplete uniform|
+|mark_excused()|Marks a specific student as excused for their violation|
+|display_info()|Displays the sheet’s data.|
 
 ---
 
