@@ -37,4 +37,7 @@ Your diagram should include:
 
 #### C. Overall Design Explanation
 Explain briefly how your classes work together in your proposed system.
-<img width="720" height="737" alt="image" src="https://github.com/user-attachments/assets/4f210306-d17a-4208-9f6a-9329ce66aade" />
+
+UML Diagram Credits:
+Andrew Lester L. Egaran
+John Nathaniel A. Andres
