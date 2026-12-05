@@ -39,5 +39,4 @@ Your diagram should include:
 Explain briefly how your classes work together in your proposed system.
 
 UML Diagram Credits:
-Andrew Lester L. Egaran
-John Nathaniel A. Andres
+Andrew Lester L. Egaran, John Nathaniel A. Andres
