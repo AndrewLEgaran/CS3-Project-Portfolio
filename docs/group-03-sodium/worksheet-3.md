@@ -31,9 +31,9 @@ Your diagram should include:
 
 | Relationship | Explanation |
 |---|---|
-|  |  |
-|  |  |
-|  |  |
+| Teachers and Attendance_sheet (Association) | Teachers interact with and fill out the attendance sheet to record attendance and update statuses such as absent, tardy, cutting class, incomplete uniform, or excused. |
+| Attendance_sheet and Students (Aggregation) | The attendance sheet tracks and groups student records and attendance statuses, while students exist independently as individuals in the class. |
+| Teachers and Students (Association) | Teachers interact with and monitor students to observe their class participation, attendance, and violations. |
 
 #### C. Overall Design Explanation
 Explain briefly how your classes work together in your proposed system.
