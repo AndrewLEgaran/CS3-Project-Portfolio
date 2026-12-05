@@ -22,10 +22,9 @@ Your diagram should include:
 #### A. Explain Your Classes
 
 | Class | What does it represent? | Why is it needed? |
-|---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|Students|The individuals being recorded.|It is needed because they are the people to be tracked, monitored and reported if ever|
+|Teachers| The individuals that are able to record the information of attendance and make changes.|Because it represents the individuals who record attendance information and make changes to it.|
+|Attendance_sheet|The class that fills out the required information for the attendance and inherits the data needed|It is needed to check, record, and manage each student's class attendance and status violations.|
 
 #### B. Explain Your Relationships
 
