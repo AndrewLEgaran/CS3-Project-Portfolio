@@ -163,9 +163,15 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
+| 1 |Teachers |Association |Attendance_sheet | The teachers are the ones who record and make changes
+
+|
+| 2 |Attendance _ sheet | Aggregation|Students | Students inherit the status of the attendance sheet
+
+|
+| 3 |Teachers | Association|Students |Teachers interact with the students
+
+ |
 | 4 | | | | |
 | 5 | | | | |
 | 6 | | | | |
